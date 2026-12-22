@@ -1,14 +1,14 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:12141A,35:115E59,70:0F766E,100:0D9488&height=220&section=header&text=Constantin&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Fullstack%20Software%20Developer%20from%20Rome&descAlignY=58&descAlign=50" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:12141A,35:115E59,70:0F766E,100:0D9488&height=220&section=header&text=Constantin&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20from%20Rome&descAlignY=58&descAlign=50" />
 </div>
 
 <h1 align="center">Hi 👋, I'm Constantin</h1>
-<h3 align="center">Fullstack developer and R&D specialist: web products, system integration, AI and blockchain</h3>
+<h3 align="center">Software developer and R&D specialist: web products, system integration, AI and blockchain</h3>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
     <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0D9488&center=true&vCenter=true&width=900&lines=Fullstack+Software+Developer;Java+%2B+Angular+%2B+Spring;System+integration+and+distributed+systems;AI+and+blockchain+R%26D;Based+in+Rome"
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0D9488&center=true&vCenter=true&width=900&lines=Software+Developer;Java+%2B+Angular+%2B+Spring;System+integration+and+distributed+systems;AI+and+blockchain+R%26D;Based+in+Rome"
       alt="Typing SVG"
     />
   </a>
